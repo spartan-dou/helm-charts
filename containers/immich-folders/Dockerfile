@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Outils requis par immich-folders.sh
 RUN apk add --no-cache bash curl jq exiftool tzdata
